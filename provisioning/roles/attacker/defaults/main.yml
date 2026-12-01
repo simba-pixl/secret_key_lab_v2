@@ -1,0 +1,6 @@
+---
+student_user: user-access   # account the user-access role actually creates (seen in the deployment log:
+                            # /home/user-access). Override here if you configure the role differently.
+lab_dir: "/home/{{ student_user }}/crypto-lab"
+scratch_dir: /root/.crypto-lab-provision
+lab_install_packages: true   # set false for an image that already has everything

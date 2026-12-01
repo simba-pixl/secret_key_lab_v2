@@ -1,0 +1,15 @@
+# APG (Automatic Problem Generator) variables: one random value per sandbox (= per student).
+# Each name MUST match an "answer_variable_name" in training.json. The value is injected into
+# provisioning as a plain Ansible variable ({{ flag_task1 }} ...) and must be what the student
+# ends up discovering -- provisioning never generates flags itself.
+#
+# `password` = "randomly generated characters". The platform does not promise an alphabet, so
+# nothing in this lab depends on it (see README, "Flags & character sets").
+flag_task1:  { type: password, length: 16 }   # Level 3  Frequency analysis -> vault
+flag_task2:  { type: password, length: 16 }   # Level 4  Ciphers and modes
+flag_task3:  { type: password, length: 16 }   # Level 5  ECB picture -> vault
+flag_task4:  { type: password, length: 16 }   # Level 6  Padding (-nopad)
+flag_task5:  { type: password, length: 16 }   # Level 7  CBC error propagation
+flag_task62: { type: password, length: 16 }   # Level 8  OFB keystream reuse
+flag_task63: { type: password, length: 16 }   # Level 9  Predictable-IV oracle (server VM)
+flag_task7:  { type: password, length: 16 }   # Level 10 Dictionary key search
